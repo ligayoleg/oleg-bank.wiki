@@ -1,21 +1,21 @@
-# Home
+# Overview
 
 ## Plan
 
 1. Sign Up and Login Pages:
-   Sign Up Page:
-   Collect user information:
-   Full Name
-   Email Address
-   Password (with strength indicators)
-   Implement server-side validation for input data.
-   Hash and securely store passwords.
-   Send a confirmation email for account activation.
-   Login Page:
-   Authenticate users based on stored credentials.
-   Implement session management to keep users logged in.
-   Include "Forgot Password" functionality with email verification.
-   Implement CAPTCHA to prevent automated login attempts.
+   - Sign Up Page:
+     - Collect user information:
+       - Full Name
+       - Email Address
+       - Password (with strength indicators)
+       - Implement server-side validation for input data.
+       - Hash and securely store passwords.
+       - Send a confirmation email for account activation.
+   - Login Page:
+     - Authenticate users based on stored credentials.
+     - Implement session management to keep users logged in.
+     - Include "Forgot Password" functionality with email verification.
+     - Implement CAPTCHA to prevent automated login attempts.
 2. Account Overview Page:
    Dashboard:
    Display account balance and recent transactions.
