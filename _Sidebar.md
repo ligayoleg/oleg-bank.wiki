@@ -1,5 +1,4 @@
 - [Overview](https://github.com/ligayoleg/oleg-bank/wiki/Overview)
-<!-- - [Development Checklist](https://github.com/ligayoleg/oleg-bank/wiki/Development-Checklist) -->
 - [Topics To Learn](https://github.com/ligayoleg/oleg-bank/wiki/TopicsToLearn)
 - [UI Development](https://github.com/ligayoleg/oleg-bank/wiki/UIDev)
 - [API Development](https://github.com/ligayoleg/oleg-bank/wiki/ApiDev)
@@ -7,3 +6,5 @@
 - [CI/CD Development](https://github.com/ligayoleg/oleg-bank/wiki/CiCdDev)
 - [Questions and Answers](https://github.com/ligayoleg/oleg-bank/wiki/QuestionsAndAnswers)
 - [Prompts](https://github.com/ligayoleg/oleg-bank/wiki/Prompts)
+- [Terms](https://github.com/ligayoleg/oleg-bank/wiki/Terms)
+<!-- - [Development Checklist](https://github.com/ligayoleg/oleg-bank/wiki/Development-Checklist) -->
