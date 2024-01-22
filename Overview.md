@@ -3,19 +3,40 @@
 ## Plan
 
 1. Sign Up and Login Pages:
-   - Sign Up Page:
+
+   - Sign Up Page (Before Email):
      - Collect user information:
-       - Full Name
+       - First Name
+       - Middle Initial (optional)
+       - Last Name
        - Email Address
-       - Password (with strength indicators)
-       - Implement server-side validation for input data.
-       - Hash and securely store passwords.
-       - Send a confirmation email for account activation.
+   - Sign Up Page (After email verification)
+
+     - Pre-existing Information from email
+       - First Name
+       - Middle Initial (optional)
+       - Last Name
+       - Email
+     - Collect user information:
+       - SSN
+       - Address
+         - Street
+         - Street More. (optional)
+         - Goverment Issued ID
+         - Employment Status
+         - Income Details
+         - Password
+         - Security Q/A (_under question_)
+         - Acceptance of Terms of Services and Privacy Policy
+         - Consent to perfrorm necessary checks (e.g. credit check)
+         - Authorization for electronic communications
+
    - Login Page:
      - Authenticate users based on stored credentials.
      - Implement session management to keep users logged in.
      - Include "Forgot Password" functionality with email verification.
      - Implement CAPTCHA to prevent automated login attempts.
+
 2. Account Overview Page:
    Dashboard:
    Display account balance and recent transactions.
